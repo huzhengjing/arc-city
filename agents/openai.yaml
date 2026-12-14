@@ -1,0 +1,4 @@
+interface:
+  display_name: "一弧一城"
+  short_description: "输入城市名，制作固定机位、半圆衔接的三十镜卡点宣传片与封面"
+  default_prompt: "用 $arc-city 做一个杭州版，按北京篇节奏完成二十秒成片和两张封面。"

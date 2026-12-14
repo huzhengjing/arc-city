@@ -1,0 +1,314 @@
+{
+  "city": "北京",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "id": 1,
+      "zh": "故宫初雪",
+      "en": "Forbidden City Roof",
+      "subject": "故宫积雪琉璃瓦屋脊，橘猫沿弧顶向右走，细雪落下",
+      "start_frame": 0,
+      "end_frame": 39,
+      "media": "media/01.png",
+      "prompt": "prompts/01.txt"
+    },
+    {
+      "id": 2,
+      "zh": "金水桥",
+      "en": "Golden Water Bridge",
+      "subject": "金水桥石栏沿桥背展开，行人越过弧顶，水面轻晃",
+      "start_frame": 39,
+      "end_frame": 76,
+      "media": "media/02.png",
+      "prompt": "prompts/02.txt"
+    },
+    {
+      "id": 3,
+      "zh": "朱门金钉",
+      "en": "Palace Gate Studs",
+      "subject": "朱漆门扇铜钉，门楣弧边下金光掠过",
+      "start_frame": 76,
+      "end_frame": 101,
+      "media": "media/03.png",
+      "prompt": "prompts/03.txt"
+    },
+    {
+      "id": 4,
+      "zh": "石狮",
+      "en": "Guardian Lion",
+      "subject": "石狮额头卷毛形成浅弧，暖光擦过石纹",
+      "start_frame": 101,
+      "end_frame": 126,
+      "media": "media/04.png",
+      "prompt": "prompts/04.txt"
+    },
+    {
+      "id": 5,
+      "zh": "北海白塔",
+      "en": "Beihai White Dagoba",
+      "subject": "北海琼岛林冠为弧，白塔从中轴升起，远处飞鸟",
+      "start_frame": 126,
+      "end_frame": 151,
+      "media": "media/05.png",
+      "prompt": "prompts/05.txt"
+    },
+    {
+      "id": 6,
+      "zh": "胡同月亮门",
+      "en": "Hutong Moon Gate",
+      "subject": "灰瓦月亮门取上半弧，门内树影轻摇",
+      "start_frame": 151,
+      "end_frame": 176,
+      "media": "media/06.png",
+      "prompt": "prompts/06.txt"
+    },
+    {
+      "id": 7,
+      "zh": "汉白玉",
+      "en": "Carved Marble",
+      "subject": "汉白玉浮雕石鼓顶缘，枯叶飘落",
+      "start_frame": 176,
+      "end_frame": 201,
+      "media": "media/07.png",
+      "prompt": "prompts/07.txt"
+    },
+    {
+      "id": 8,
+      "zh": "北京鸽哨",
+      "en": "Pigeon Whistles",
+      "subject": "成排鸽哨在弧形架上露出竹木管口",
+      "start_frame": 201,
+      "end_frame": 213,
+      "media": "media/08.png",
+      "prompt": "prompts/08.txt"
+    },
+    {
+      "id": 9,
+      "zh": "冰糖葫芦",
+      "en": "Candied Hawthorn",
+      "subject": "糖葫芦山楂沿浅弧密排，糖衣反光",
+      "start_frame": 213,
+      "end_frame": 226,
+      "media": "media/09.png",
+      "prompt": "prompts/09.txt"
+    },
+    {
+      "id": 10,
+      "zh": "花毽",
+      "en": "Feather Shuttlecocks",
+      "subject": "彩色花毽羽毛排成拱顶，羽尖轻动",
+      "start_frame": 226,
+      "end_frame": 238,
+      "media": "media/10.png",
+      "prompt": "prompts/10.txt"
+    },
+    {
+      "id": 11,
+      "zh": "二八车轮",
+      "en": "Bicycle Wheel",
+      "subject": "二八自行车轮胎上缘，辐条转动",
+      "start_frame": 238,
+      "end_frame": 251,
+      "media": "media/11.png",
+      "prompt": "prompts/11.txt"
+    },
+    {
+      "id": 12,
+      "zh": "胡同车铃",
+      "en": "Hutong Bicycle Bell",
+      "subject": "胡同自行车铃铛穹顶反射老屋",
+      "start_frame": 251,
+      "end_frame": 263,
+      "media": "media/12.png",
+      "prompt": "prompts/12.txt"
+    },
+    {
+      "id": 13,
+      "zh": "国家大剧院",
+      "en": "National Grand Theatre",
+      "subject": "国家大剧院金属穹顶映入水中",
+      "start_frame": 263,
+      "end_frame": 276,
+      "media": "media/13.png",
+      "prompt": "prompts/13.txt"
+    },
+    {
+      "id": 14,
+      "zh": "鸟巢",
+      "en": "Bird’s Nest",
+      "subject": "鸟巢上沿钢梁交错",
+      "start_frame": 276,
+      "end_frame": 288,
+      "media": "media/14.png",
+      "prompt": "prompts/14.txt"
+    },
+    {
+      "id": 15,
+      "zh": "万里长城",
+      "en": "The Great Wall",
+      "subject": "长城城墙随山脊拱起，天边有飞鸟",
+      "start_frame": 288,
+      "end_frame": 301,
+      "media": "media/15.png",
+      "prompt": "prompts/15.txt"
+    },
+    {
+      "id": 16,
+      "zh": "京剧凤冠",
+      "en": "Peking Opera Crown",
+      "subject": "京剧凤冠珠翠沿冠顶成弧，深色背景",
+      "start_frame": 301,
+      "end_frame": 313,
+      "media": "media/16.png",
+      "prompt": "prompts/16.txt",
+      "ink": "#fff4de"
+    },
+    {
+      "id": 17,
+      "zh": "京式点心",
+      "en": "Imperial Pastries",
+      "subject": "京八件酥皮点心沿盘面垒起",
+      "start_frame": 313,
+      "end_frame": 326,
+      "media": "media/17.png",
+      "prompt": "prompts/17.txt"
+    },
+    {
+      "id": 18,
+      "zh": "北京烤鸭",
+      "en": "Peking Duck",
+      "subject": "烤鸭枣红鸭皮隆起，蒸汽轻散",
+      "start_frame": 326,
+      "end_frame": 339,
+      "media": "media/18.png",
+      "prompt": "prompts/18.txt",
+      "ink": "#fff4de"
+    },
+    {
+      "id": 19,
+      "zh": "果木炭火",
+      "en": "Charcoal Embers",
+      "subject": "果木炭火沿炉壁上缘升起火星",
+      "start_frame": 339,
+      "end_frame": 351,
+      "media": "media/19.png",
+      "prompt": "prompts/19.txt",
+      "ink": "#fff4de"
+    },
+    {
+      "id": 20,
+      "zh": "豆汁儿",
+      "en": "Fermented Mung Bean Soup",
+      "subject": "豆汁儿碗沿弧线，热气透光",
+      "start_frame": 351,
+      "end_frame": 363,
+      "media": "media/20.png",
+      "prompt": "prompts/20.txt"
+    },
+    {
+      "id": 21,
+      "zh": "糖蒜",
+      "en": "Sweet Pickled Garlic",
+      "subject": "糖蒜头顶弧面，汁液闪光",
+      "start_frame": 363,
+      "end_frame": 376,
+      "media": "media/21.png",
+      "prompt": "prompts/21.txt"
+    },
+    {
+      "id": 22,
+      "zh": "芝麻烧饼",
+      "en": "Sesame Flatbread",
+      "subject": "芝麻烧饼焦黄圆顶，芝麻清晰",
+      "start_frame": 376,
+      "end_frame": 389,
+      "media": "media/22.png",
+      "prompt": "prompts/22.txt"
+    },
+    {
+      "id": 23,
+      "zh": "手切羊肉",
+      "en": "Hand-Cut Lamb",
+      "subject": "羊肉薄片沿圆盘上沿扇形铺开",
+      "start_frame": 389,
+      "end_frame": 401,
+      "media": "media/23.png",
+      "prompt": "prompts/23.txt"
+    },
+    {
+      "id": 24,
+      "zh": "铜锅涮肉",
+      "en": "Copper Pot Hotpot",
+      "subject": "铜锅涮肉锅沿，蒸汽从两侧升起",
+      "start_frame": 401,
+      "end_frame": 413,
+      "media": "media/24.png",
+      "prompt": "prompts/24.txt",
+      "ink": "#fff4de"
+    },
+    {
+      "id": 25,
+      "zh": "天坛古柏",
+      "en": "Ancient Cypresses",
+      "subject": "天坛古柏树冠成弧，枝梢轻摇",
+      "start_frame": 413,
+      "end_frame": 426,
+      "media": "media/25.png",
+      "prompt": "prompts/25.txt"
+    },
+    {
+      "id": 26,
+      "zh": "圜丘坛",
+      "en": "Circular Mound Altar",
+      "subject": "圜丘坛栏杆拱起，汉白玉纹理",
+      "start_frame": 426,
+      "end_frame": 439,
+      "media": "media/26.png",
+      "prompt": "prompts/26.txt"
+    },
+    {
+      "id": 27,
+      "zh": "回音壁",
+      "en": "The Echo Wall",
+      "subject": "回音壁青瓦墙头横贯画面",
+      "start_frame": 439,
+      "end_frame": 451,
+      "media": "media/27.png",
+      "prompt": "prompts/27.txt"
+    },
+    {
+      "id": 28,
+      "zh": "鎏金宝顶",
+      "en": "Golden Finial",
+      "subject": "鎏金宝顶居中，天坛蓝瓦上缘横贯两侧",
+      "start_frame": 451,
+      "end_frame": 464,
+      "media": "media/28.png",
+      "prompt": "prompts/28.txt"
+    },
+    {
+      "id": 29,
+      "zh": "汉白玉台",
+      "en": "Marble Terrace",
+      "subject": "汉白玉台栏杆与中央石阶，栏杆主弧承接下镜",
+      "start_frame": 464,
+      "end_frame": 476,
+      "media": "media/29.png",
+      "prompt": "prompts/29.txt"
+    },
+    {
+      "id": 30,
+      "zh": "京华檐下",
+      "en": "Under Beijing’s Eaves",
+      "subject": "祈年殿蓝瓦穹顶，宝顶居中，左侧日出前天空留白",
+      "start_frame": 476,
+      "end_frame": 600,
+      "media": "media/30.mp4",
+      "prompt": "prompts/30.txt",
+      "first_frame": "media/30.png",
+      "video_prompt": "prompts/30-video.txt"
+    }
+  ]
+}
